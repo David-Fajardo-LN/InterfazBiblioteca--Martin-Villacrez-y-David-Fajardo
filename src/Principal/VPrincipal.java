@@ -49,6 +49,7 @@ public class VPrincipal extends Frame{
         Button bUsuario = new Button("REGISTRAR USUARIO");
         Button bPrestamo = new Button("REGISTRAR PRESTAMO");
         Button bDevolucion = new Button("REGISTRAR DEVOLUCION");
+        Button bConsultar = new Button("REGISTRAR LIBRO");
         
         Button bInformacion = new Button("CONSULTAR INFORMACION");
         bInformacion.setPreferredSize(new Dimension(300, 50));
@@ -91,6 +92,13 @@ public class VPrincipal extends Frame{
             @Override
             public void actionPerformed(ActionEvent e) {
             new VUsuario();
+            dispose();
+            }
+        });
+        bConsultar.addActionListener(new ActionListener() {
+            @Override
+            public void actionPerformed(ActionEvent e) {
+            new VConsultar();
             dispose();
             }
         });
