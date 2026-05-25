@@ -2,8 +2,10 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
-package Logica;
+package IntefazClases;
 import java.awt.*;
+import java.awt.event.ActionEvent;
+import java.awt.event.ActionListener;
 /**
  *
  * @author User
@@ -74,6 +76,24 @@ public class VDevolucion extends Frame{
         add(pTitulo, BorderLayout.NORTH);
         add(pInferior, BorderLayout.SOUTH);
         setVisible(true);
+        
+        
+        bAceptar.addActionListener(new ActionListener(){
+            @Override
+            public void actionPerformed(ActionEvent e) {
+            new DGenerada();
+            setVisible(false);
+            }
+        });
+        
+        bCancelar.addActionListener(new ActionListener() {
+
+            @Override
+            public void actionPerformed(ActionEvent e) {
+                new VPrincipal();
+                setVisible(false);
+            }
+        });
     }
     public static void main(String[] args) {
         new VDevolucion();

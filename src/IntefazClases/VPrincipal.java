@@ -2,8 +2,14 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
-package Logica;
+package IntefazClases;
+import IntefazClases.VDevolucion;
+
 import java.awt.*;
+import java.awt.event.ActionEvent;
+import java.awt.event.ActionListener;
+import java.awt.event.WindowAdapter;
+import java.awt.event.WindowEvent;
 /**
  *
  * @author User
@@ -58,6 +64,31 @@ public class VPrincipal extends Frame{
         add(pTitulo, BorderLayout.NORTH);
         add(pMedioContenedor, BorderLayout.CENTER);
         add(pInferior, BorderLayout.SOUTH);
+        
+        bDevolucion.addActionListener(new ActionListener() {
+            @Override
+            public void actionPerformed(ActionEvent e) {
+            new VDevolucion();
+            setVisible(false);
+            }
+        });
+        
+        bPrestamo.addActionListener(new ActionListener() {
+            @Override
+            public void actionPerformed(ActionEvent e) {
+            new VPrestamo();
+            setVisible(false);
+            }
+        });
+        
+        addWindowListener(new WindowAdapter() {
+            @Override
+            public void windowClosing(WindowEvent e) {
+                dispose();
+                System.exit(0);
+            }
+        });
+        
         
         setVisible(true);
         
