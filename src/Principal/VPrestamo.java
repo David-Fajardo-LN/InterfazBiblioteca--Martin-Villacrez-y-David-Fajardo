@@ -2,7 +2,8 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
-package IntefazClases;
+package Principal;
+import Secundarias.PGenerado;
 import java.awt.*;
 import java.awt.ActiveEvent;
 import java.awt.event.ActionEvent;
@@ -89,22 +90,15 @@ public class VPrestamo extends Frame{
             @Override
             public void actionPerformed(ActionEvent e) {
             new PGenerado();
-            setVisible(false);
+            dispose();
             }
         });
-        
         bCancelar.addActionListener(new ActionListener() {
-
             @Override
             public void actionPerformed(ActionEvent e) {
                 new VPrincipal();
-                setVisible(false);
+                dispose();
             }
-        });
-        
-        
-    }
-    public static void main(String[] args) {
-            new VPrestamo();
+        });   
     }
 }

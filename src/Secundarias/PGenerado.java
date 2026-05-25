@@ -2,13 +2,15 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
-package IntefazClases;
+package Secundarias;
+import Principal.VDevolucion;
+import Principal.VPrincipal;
 import java.awt.*;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 
-public class DGenerada extends Frame{
-    public DGenerada(){
+public class PGenerado extends Frame{
+    public PGenerado(){
         setLayout(new BorderLayout());
         setSize(1900, 1080);
         setBackground(Color.WHITE);
@@ -17,13 +19,11 @@ public class DGenerada extends Frame{
         pTitulo.setBackground(Color.BLACK);
         pTitulo.setLayout(new FlowLayout(FlowLayout.CENTER, 0, 30));
         
-        Label tTitulo = new Label("DEVOLUCION GENERADA CON EXITO");
+        Label tTitulo = new Label("PRESTAMO GENERADO CON EXITO");
         tTitulo.setFont(new Font("Arial", Font.PLAIN, 50));
         tTitulo.setForeground(Color.WHITE);
         pTitulo.add(tTitulo);
         
-        
-
         Panel pMedioContenedor = new Panel();
         pMedioContenedor.setLayout(new GridBagLayout());
         pMedioContenedor.setBackground(Color.WHITE);
@@ -37,7 +37,7 @@ public class DGenerada extends Frame{
         barraInfoTitulo.setBackground(Color.BLACK);
         barraInfoTitulo.setLayout(new FlowLayout(FlowLayout.LEFT, 20, 15));
         
-        Label lblInfoTitulo = new Label("INFORMACION GENERAL DE LA DEVOLUCION");
+        Label lblInfoTitulo = new Label("INFORMACION GENERAL DEL PRESTAMO");
         lblInfoTitulo.setFont(new Font("Arial", Font.BOLD, 18));
         lblInfoTitulo.setForeground(Color.WHITE);
         barraInfoTitulo.add(lblInfoTitulo);
@@ -48,7 +48,7 @@ public class DGenerada extends Frame{
         contenidoGris.setLayout(new FlowLayout(FlowLayout.LEFT, 30, 40));
         
         
-        Label lblMensaje = new Label("La devolicon se ha procesado correctamente.");
+        Label lblMensaje = new Label("El prestamo se ha procesado correctamente.");
         
         
         lblMensaje.setFont(new Font("Arial", Font.PLAIN, 18));
@@ -64,7 +64,7 @@ public class DGenerada extends Frame{
         pInferior.setPreferredSize(new Dimension(1900, 320));
         pInferior.setLayout(new FlowLayout(FlowLayout.CENTER, 50, 50));
         
-        Button bRegistrarOtro = new Button("REGISTRAR OTRO");
+        Button bRegistrarOtro = new Button("GENERAR OTRO");
         bRegistrarOtro.setPreferredSize(new Dimension(300, 100));
         Button bSalir = new Button("SALIR");
         bSalir.setPreferredSize(new Dimension(300, 100));
@@ -81,7 +81,7 @@ public class DGenerada extends Frame{
             @Override
             public void actionPerformed(ActionEvent e) {
             new VDevolucion();
-            setVisible(false);
+            dispose();
             }
         });
         
@@ -90,10 +90,13 @@ public class DGenerada extends Frame{
             @Override
             public void actionPerformed(ActionEvent e) {
                 new VPrincipal();
-                setVisible(false);
+                dispose();
             }
         });
         
         setVisible(true);
+    }
+    public static void main(String[] args) {
+        new PGenerado();
     }
 }

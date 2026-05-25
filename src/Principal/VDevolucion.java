@@ -2,7 +2,8 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
-package IntefazClases;
+package Principal;
+import Secundarias.DGenerada;
 import java.awt.*;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
@@ -27,14 +28,12 @@ public class VDevolucion extends Frame{
         texTitulo.setForeground(Color.WHITE);
         
         pTitulo.add(texTitulo);
-        
         Panel pMedioContenedor = new Panel();
         pMedioContenedor.setLayout(new BorderLayout());
 
         Panel colchonSuperior = new Panel();
         colchonSuperior.setPreferredSize(new Dimension(1900, 250));
         pMedioContenedor.add(colchonSuperior, BorderLayout.NORTH);
-
 
         Panel pMedio = new Panel();
         pMedio.setPreferredSize(new Dimension(1000, 120));
@@ -59,7 +58,6 @@ public class VDevolucion extends Frame{
         pMedioCentrado.add(pMedio);
         pMedioContenedor.add(pMedioCentrado, BorderLayout.CENTER);
         
-        
         Panel pInferior = new Panel();
         pInferior.setPreferredSize(new Dimension(1900,320));
         pInferior.setLayout(new FlowLayout(FlowLayout.CENTER,50,50));
@@ -77,25 +75,19 @@ public class VDevolucion extends Frame{
         add(pInferior, BorderLayout.SOUTH);
         setVisible(true);
         
-        
         bAceptar.addActionListener(new ActionListener(){
             @Override
             public void actionPerformed(ActionEvent e) {
             new DGenerada();
-            setVisible(false);
+            dispose();
             }
         });
-        
         bCancelar.addActionListener(new ActionListener() {
-
             @Override
             public void actionPerformed(ActionEvent e) {
                 new VPrincipal();
-                setVisible(false);
+                dispose();
             }
         });
-    }
-    public static void main(String[] args) {
-        new VDevolucion();
     }
 }

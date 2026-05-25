@@ -2,14 +2,17 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
-package IntefazClases;
-import IntefazClases.VDevolucion;
+package Principal;
+import Principal.VDevolucion;
 
 import java.awt.*;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 import java.awt.event.WindowAdapter;
 import java.awt.event.WindowEvent;
+
+
+
 /**
  *
  * @author User
@@ -17,7 +20,6 @@ import java.awt.event.WindowEvent;
 public class VPrincipal extends Frame{
 
     public VPrincipal (){
-        
         setLayout(new BorderLayout());
         setSize(1900, 1080);
         setBackground(Color.WHITE);
@@ -58,7 +60,6 @@ public class VPrincipal extends Frame{
         
         pMedioContenedor.add(pMedio);
         
-        
         pInferior.add(bInformacion);
         
         add(pTitulo, BorderLayout.NORTH);
@@ -69,18 +70,16 @@ public class VPrincipal extends Frame{
             @Override
             public void actionPerformed(ActionEvent e) {
             new VDevolucion();
-            setVisible(false);
+            dispose();
             }
         });
-        
         bPrestamo.addActionListener(new ActionListener() {
             @Override
             public void actionPerformed(ActionEvent e) {
             new VPrestamo();
-            setVisible(false);
+            dispose();
             }
         });
-        
         addWindowListener(new WindowAdapter() {
             @Override
             public void windowClosing(WindowEvent e) {
@@ -89,11 +88,6 @@ public class VPrincipal extends Frame{
             }
         });
         
-        
-        setVisible(true);
-        
-    }
-    public static void main(String[] args) {
-        new VPrincipal();
+        setVisible(true); 
     }
 }
