@@ -33,7 +33,6 @@ public class VLibro extends Frame{
         colchonSuperior.setPreferredSize(new Dimension(1900, 250));
         pMedioContenedor.add(colchonSuperior, BorderLayout.NORTH);
 
-
         Panel pMedio = new Panel();
         pMedio.setPreferredSize(new Dimension(1000, 120));
         pMedio.setLayout(new GridLayout(2, 2, 20, 20));

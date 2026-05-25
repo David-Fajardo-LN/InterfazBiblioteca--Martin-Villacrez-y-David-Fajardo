@@ -80,6 +80,20 @@ public class VPrincipal extends Frame{
             dispose();
             }
         });
+        bLibro.addActionListener(new ActionListener() {
+            @Override
+            public void actionPerformed(ActionEvent e) {
+            new VLibro();
+            dispose();
+            }
+        });
+        bUsuario.addActionListener(new ActionListener() {
+            @Override
+            public void actionPerformed(ActionEvent e) {
+            new VUsuario();
+            dispose();
+            }
+        });
         addWindowListener(new WindowAdapter() {
             @Override
             public void windowClosing(WindowEvent e) {
