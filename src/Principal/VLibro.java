@@ -20,7 +20,7 @@ public class VLibro extends Frame{
         pTitulo.setBackground(Color.BLACK);
         pTitulo.setLayout(new FlowLayout(FlowLayout.CENTER));
         
-        Label texTitulo = new Label("REGISTRAR LIBRO");
+        Label texTitulo = new Label("Registrar libro");
         texTitulo.setFont(new Font("Arial", Font.PLAIN,50));
         texTitulo.setForeground(Color.WHITE);
         
@@ -42,7 +42,7 @@ public class VLibro extends Frame{
         TextField tFI = new TextField(20);
         tFI.setFont(new Font("Arial", Font.PLAIN, 24));
 
-        Label tituloLibro = new Label("TITULO DEL LIBRO: ");
+        Label tituloLibro = new Label("Titulo: ");
         tituloLibro.setFont(new Font("Arial", Font.PLAIN, 30));
         TextField tFT = new TextField(20);
         tFT.setFont(new Font("Arial", Font.PLAIN, 24));
@@ -61,9 +61,9 @@ public class VLibro extends Frame{
         pInferior.setPreferredSize(new Dimension(1900,320));
         pInferior.setLayout(new FlowLayout(FlowLayout.CENTER,50,50));
         
-        Button bCancelar = new Button("CANCELAR");
+        Button bCancelar = new Button("Cancelar");
         bCancelar.setPreferredSize(new Dimension(300, 100));
-        Button bAceptar = new Button("ACEPTAR");
+        Button bAceptar = new Button("Aceptar");
         bAceptar.setPreferredSize(new Dimension(300, 100));
         
         pInferior.add(bCancelar);

@@ -20,7 +20,7 @@ public class LConsultado extends Frame{
         pTitulo.setBackground(Color.BLACK);
         pTitulo.setLayout(new FlowLayout(FlowLayout.CENTER,0,30));
         
-        Label tTitulo = new Label("INFORMACION DEL LIBRO");
+        Label tTitulo = new Label("Info del libro");
         tTitulo.setFont(new Font("Arial", Font.PLAIN,50));
         tTitulo.setForeground(Color.WHITE);
         
@@ -38,33 +38,26 @@ public class LConsultado extends Frame{
         cuadroGris.setLayout(new GridLayout(3,1,20,20));
 
         
-        Label l1 = new Label("ISBN: 0102030405");
+        Label l1 = new Label("ISBN: 1802910873");
         l1.setFont(new Font("Arial", Font.PLAIN,25));
 
-        Label l2 = new Label("TITULO: CIEN ANOS DE SOLEDAD");
+        Label l2 = new Label("Titulo: El ratón perez");
         l2.setFont(new Font("Arial", Font.PLAIN,25));
-
-        Label l3 = new Label("CONSULTA REALIZADA CORRECTAMENTE");
-        l3.setFont(new Font("Arial", Font.PLAIN,25));
-
         
         cuadroGris.add(l1);
         cuadroGris.add(l2);
-        cuadroGris.add(l3);
 
-        
         pCentro.add(cuadroGris);
-
         
         Panel pInferior = new Panel();
         pInferior.setPreferredSize(new Dimension(1900,320));
         pInferior.setLayout(new FlowLayout(FlowLayout.CENTER,50,50));
 
         
-        Button bConsultarOtro = new Button("CONSULTAR OTRO");
+        Button bConsultarOtro = new Button("Realizar otra consulta");
         bConsultarOtro.setPreferredSize(new Dimension(300,100));
 
-        Button bSalir = new Button("SALIR");
+        Button bSalir = new Button("Salir");
         bSalir.setPreferredSize(new Dimension(300,100));
 
         

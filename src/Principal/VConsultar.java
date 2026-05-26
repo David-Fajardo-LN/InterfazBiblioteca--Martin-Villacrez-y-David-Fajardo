@@ -21,7 +21,7 @@ public class VConsultar extends Frame{
         pTitulo.setBackground(Color.BLACK);
         pTitulo.setLayout(new FlowLayout(FlowLayout.CENTER,0,30));
         
-        Label tTitulo = new Label("CONSULTAR INFORMACION");
+        Label tTitulo = new Label("Consultar información");
         tTitulo.setFont(new Font("Arial", Font.PLAIN,50));
         tTitulo.setForeground(Color.WHITE);
         
@@ -32,10 +32,10 @@ public class VConsultar extends Frame{
         pCentro.setLayout(new FlowLayout(FlowLayout.CENTER,100,300));
         
         
-        Button bLibro = new Button("CONSULTAR LIBRO");
+        Button bLibro = new Button("Consultar libro");
         bLibro.setPreferredSize(new Dimension(300,100));
         
-        Button bUsuario = new Button("CONSULTAR USUARIO");
+        Button bUsuario = new Button("Consultar usuario");
         bUsuario.setPreferredSize(new Dimension(300,100));
         
         

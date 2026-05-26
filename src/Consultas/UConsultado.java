@@ -20,7 +20,7 @@ public class UConsultado extends Frame{
         pTitulo.setBackground(Color.BLACK);
         pTitulo.setLayout(new FlowLayout(FlowLayout.CENTER,0,30));
         
-        Label tTitulo = new Label("INFORMACION DEL USUARIO");
+        Label tTitulo = new Label("Informacion del usuario:");
         tTitulo.setFont(new Font("Arial", Font.PLAIN,50));
         tTitulo.setForeground(Color.WHITE);
         
@@ -38,27 +38,23 @@ public class UConsultado extends Frame{
         cuadroGris.setLayout(new GridLayout(5,1,20,20));
 
         
-        Label l1 = new Label("CEDULA: 0102030405");
+        Label l1 = new Label("Cédula: 0189898901");
         l1.setFont(new Font("Arial", Font.PLAIN,25));
 
-        Label l2 = new Label("NOMBRE: JUAN PEREZ");
+        Label l2 = new Label("Nombre: Pepito Perez");
         l2.setFont(new Font("Arial", Font.PLAIN,25));
 
-        Label l3 = new Label("DIRECCION: CUENCA");
+        Label l3 = new Label("Direcció : Nueva Loja");
         l3.setFont(new Font("Arial", Font.PLAIN,25));
 
-        Label l4 = new Label("N TELEFONICO: 0999999999");
+        Label l4 = new Label("Número Telefónico: 0962019989");
         l4.setFont(new Font("Arial", Font.PLAIN,25));
-
-        Label l5 = new Label("CONSULTA REALIZADA CORRECTAMENTE");
-        l5.setFont(new Font("Arial", Font.PLAIN,25));
 
         
         cuadroGris.add(l1);
         cuadroGris.add(l2);
         cuadroGris.add(l3);
         cuadroGris.add(l4);
-        cuadroGris.add(l5);
 
         
         pCentro.add(cuadroGris);
@@ -69,10 +65,10 @@ public class UConsultado extends Frame{
         pInferior.setLayout(new FlowLayout(FlowLayout.CENTER,50,50));
 
         
-        Button bConsultarOtro = new Button("CONSULTAR OTRO");
+        Button bConsultarOtro = new Button("Realizar otra consula");
         bConsultarOtro.setPreferredSize(new Dimension(300,100));
 
-        Button bSalir = new Button("SALIR");
+        Button bSalir = new Button("Salir");
         bSalir.setPreferredSize(new Dimension(300,100));
 
         

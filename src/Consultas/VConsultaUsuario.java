@@ -20,7 +20,7 @@ public class VConsultaUsuario extends Frame{
         pTitulo.setBackground(Color.BLACK);
         pTitulo.setLayout(new FlowLayout(FlowLayout.CENTER,0,30));
         
-        Label tTitulo = new Label("CONSULTAR USUARIO");
+        Label tTitulo = new Label("Consultar Usuario");
         tTitulo.setFont(new Font("Arial", Font.PLAIN,50));
         tTitulo.setForeground(Color.WHITE);
         
@@ -40,13 +40,13 @@ public class VConsultaUsuario extends Frame{
         pMedio.setLayout(new GridLayout(2,2,20,20));
 
         
-        Label cedula = new Label("CEDULA: ");
+        Label cedula = new Label("Cedula: ");
         cedula.setFont(new Font("Arial", Font.PLAIN,30));
         TextField tFC = new TextField(20);
         tFC.setFont(new Font("Arial", Font.PLAIN,24));
 
         
-        Label nombre = new Label("NOMBRE DEL USUARIO: ");
+        Label nombre = new Label("Nombre ");
         nombre.setFont(new Font("Arial", Font.PLAIN,30));
         TextField tFN = new TextField(20);
         tFN.setFont(new Font("Arial", Font.PLAIN,24));
@@ -69,10 +69,10 @@ public class VConsultaUsuario extends Frame{
         pInferior.setLayout(new FlowLayout(FlowLayout.CENTER,50,50));
         
         
-        Button bConsultar = new Button("CONSULTAR");
+        Button bConsultar = new Button("Consultar");
         bConsultar.setPreferredSize(new Dimension(300,100));
         
-        Button bCancelar = new Button("CANCELAR");
+        Button bCancelar = new Button("Cancelar");
         bCancelar.setPreferredSize(new Dimension(300,100));
         
         

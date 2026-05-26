@@ -20,7 +20,7 @@ public class VUsuario extends Frame{
         pTitulo.setBackground(Color.BLACK);
         pTitulo.setLayout(new FlowLayout(FlowLayout.CENTER));
         
-        Label texTitulo = new Label("REGISTRAR USUARIO");
+        Label texTitulo = new Label("Registrar usuario");
         texTitulo.setFont(new Font("Arial", Font.PLAIN,50));
         texTitulo.setForeground(Color.WHITE);
         
@@ -38,27 +38,27 @@ public class VUsuario extends Frame{
         pMedio.setPreferredSize(new Dimension(1000, 300));
         pMedio.setLayout(new GridLayout(5, 2, 20, 20));
 
-        Label cedula = new Label("CEDULA: ");
+        Label cedula = new Label("Cedula: ");
         cedula.setFont(new Font("Arial", Font.PLAIN, 30));
         TextField tFC = new TextField(20);
         tFC.setFont(new Font("Arial", Font.PLAIN, 24));
 
-        Label nombre = new Label("NOMBRE: ");
+        Label nombre = new Label("Nombre: ");
         nombre.setFont(new Font("Arial", Font.PLAIN, 30));
         TextField tFN = new TextField(20);
         tFN.setFont(new Font("Arial", Font.PLAIN, 24));
 
-        Label direccion = new Label("DIRECCION: ");
+        Label direccion = new Label("Dirección: ");
         direccion.setFont(new Font("Arial", Font.PLAIN, 30));
         TextField tFD = new TextField(20);
         tFD.setFont(new Font("Arial", Font.PLAIN, 24));
 
-        Label nTelefonico = new Label("N TELEFONICO: ");
+        Label nTelefonico = new Label("Número telefónico: ");
         nTelefonico.setFont(new Font("Arial", Font.PLAIN, 30));
         TextField tFT = new TextField(20);
         tFT.setFont(new Font("Arial", Font.PLAIN, 24));
         
-        Label cElectronico = new Label("C ELECTRONICO: ");
+        Label cElectronico = new Label("Correo electrónico: ");
         cElectronico.setFont(new Font("Arial", Font.PLAIN, 30));
         TextField tFE = new TextField(20);
         tFE.setFont(new Font("Arial", Font.PLAIN, 24));
@@ -83,9 +83,9 @@ public class VUsuario extends Frame{
         pInferior.setPreferredSize(new Dimension(1900,320));
         pInferior.setLayout(new FlowLayout(FlowLayout.CENTER,50,50));
         
-        Button bCancelar = new Button("CANCELAR");
+        Button bCancelar = new Button("Cancelar");
         bCancelar.setPreferredSize(new Dimension(300, 100));
-        Button bAceptar = new Button("ACEPTAR");
+        Button bAceptar = new Button("Aceptar");
         bAceptar.setPreferredSize(new Dimension(300, 100));
         
         pInferior.add(bCancelar);
