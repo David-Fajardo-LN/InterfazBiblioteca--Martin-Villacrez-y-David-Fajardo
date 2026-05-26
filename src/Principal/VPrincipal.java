@@ -95,7 +95,7 @@ public class VPrincipal extends Frame{
             dispose();
             }
         });
-        bConsultar.addActionListener(new ActionListener() {
+        bInformacion.addActionListener(new ActionListener() {
             @Override
             public void actionPerformed(ActionEvent e) {
             new VConsultar();
